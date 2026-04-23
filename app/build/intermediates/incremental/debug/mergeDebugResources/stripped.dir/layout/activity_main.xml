@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#121212">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Babble"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Restoration Field Assistant"
+        android:textSize="14sp"
+        android:textColor="#888888"
+        android:layout_marginBottom="64dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Complete both steps to start:"
+        android:textColor="#CCCCCC"
+        android:textSize="14sp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnEnableAccessibility"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="1. Enable Accessibility"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnEnableOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="2. Enable Overlay"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/btnStartBabble"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="Start Babble"
+        android:textSize="18sp"
+        android:enabled="false" />
+
+</LinearLayout>

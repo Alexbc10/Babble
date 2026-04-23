@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -16,12 +18,10 @@ android {
         versionName = "0.1.0-milestone1"
 
         val localProps = rootProject.file("local.properties")
-        val openaiKey = if (localProps.exists()) {
-            java.util.Properties().apply { load(localProps.inputStream()) }.getProperty("OPENAI_API_KEY", "")
-        } else ""
-        val anthropicKey = if (localProps.exists()) {
-            java.util.Properties().apply { load(localProps.inputStream()) }.getProperty("ANTHROPIC_API_KEY", "")
-        } else ""
+        val props = Properties()
+        if (localProps.exists()) props.load(localProps.inputStream())
+        val openaiKey = props.getProperty("OPENAI_API_KEY", "")
+        val anthropicKey = props.getProperty("ANTHROPIC_API_KEY", "")
 
         buildConfigField("String", "OPENAI_API_KEY", "\"$openaiKey\"")
         buildConfigField("String", "ANTHROPIC_API_KEY", "\"$anthropicKey\"")
