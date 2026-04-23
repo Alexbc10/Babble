@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Babble</string>
+    <string name="accessibility_service_label">Babble Field Assistant</string>
+    <string name="accessibility_service_description">Babble reads job data from PSA to help structure your field notes. No data is stored or transmitted without your action.</string>
+</resources>
